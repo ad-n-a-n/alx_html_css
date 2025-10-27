@@ -34,5 +34,5 @@ alx_html_css/
 
 ## Author
 
-Made by Emmanuel Paul Chukwuma  
-[GitHub Profile](https://github.com/cKm-IceCold)
+Made by Adnan Ahmad Haruna  
+[GitHub Profile](https://github.com/ad-n-a-n)
